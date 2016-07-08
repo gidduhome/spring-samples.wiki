@@ -1,0 +1,2 @@
+The purpose of this project is to add spring-actuator to spring-boot project and show what all features enables by default.
+And also to show what features are available and can be enabled.
