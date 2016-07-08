@@ -1,0 +1,1 @@
+The purpose if this project is very simple spring-boot project.
