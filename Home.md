@@ -4,7 +4,7 @@ The purpose of this repository is to create multiple spring-projects in incremen
 
 # The projects in this repository are:
 
-1. [spring-boot](https://github.com/gidduhome/spring-samples/wiki/Spring-boot)
-1. [spring-actuator](https://github.com/gidduhome/spring-samples/wiki/spring-actuator)
-1. [spring-mongo](https://github.com/gidduhome/spring-samples/wiki/spring-mongo)
-1. [spring-configserver](https://github.com/gidduhome/spring-samples/wiki/Spring-configserver)
+1. [Spring Boot](https://github.com/gidduhome/spring-samples/wiki/Spring-boot)
+1. [Spring Actuator](https://github.com/gidduhome/spring-samples/wiki/spring-actuator)
+1. [Spring Mongo](https://github.com/gidduhome/spring-samples/wiki/spring-mongo)
+1. [Spring Configserver](https://github.com/gidduhome/spring-samples/wiki/Spring-configserver)
