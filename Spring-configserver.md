@@ -1,0 +1,1 @@
+This is an example of spring configuration service using spring-boot.
